@@ -47,9 +47,3 @@ dependencyResolutionManagement {
 ```
 
 
-
-
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-**Next Step:** Would you like me to generate a `CHANGELOG.md` or a `CONTRIBUTING.md` file to accompany this README?
